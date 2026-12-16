@@ -1,6 +1,8 @@
 # ⚡ Scalper Engine
 
-> **Open-Source High-Throughput Retail Task Engine, Concurrency Laboratory, and Real-Time Telemetry Monitor**  
+The project version is in [package.json](package.json).
+
+> **Retail task dashboard and concurrency simulator**  
 > Created and maintained by **[Ayaan Khan](https://github.com/Ayaan-M-Khan/Bot-Scalper)**  
 
 ---
@@ -83,7 +85,7 @@ Scalper features an integrated visual monitor dashboard:
 
 ---
 
-## 📜 License & Attribution
+## Attribution
 
 - **Creator:** [Ayaan Khan](https://github.com/Ayaan-M-Khan)
 - **Repository:** [https://github.com/Ayaan-M-Khan/Bot-Scalper](https://github.com/Ayaan-M-Khan/Bot-Scalper)
