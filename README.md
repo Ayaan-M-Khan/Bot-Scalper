@@ -1,8 +1,7 @@
 # ⚡ Scalper Engine
 
 > **Open-Source High-Throughput Retail Task Engine, Concurrency Laboratory, and Real-Time Telemetry Monitor**  
-> Created and maintained by **[Ayaan Khan](https://github.com/Ayaan-M-Khan/pokemon-bot)**  
-> Licensed under the [MIT License](LICENSE) — 100% Free & Open Source.
+> Created and maintained by **[Ayaan Khan](https://github.com/Ayaan-M-Khan/Bot-Scalper)**  
 
 ---
 
@@ -14,8 +13,8 @@ Run Scalper locally in an **isolated, standalone desktop application format** wi
 
 #### 1. Clone the repository
 ```bash
-git clone https://github.com/Ayaan-M-Khan/pokemon-bot.git
-cd pokemon-bot
+git clone https://github.com/Ayaan-M-Khan/Bot-Scalper.git
+cd Bot-Scalper
 ```
 
 #### 2. Run Automated Environment Setup
@@ -87,5 +86,4 @@ Scalper features an integrated visual monitor dashboard:
 ## 📜 License & Attribution
 
 - **Creator:** [Ayaan Khan](https://github.com/Ayaan-M-Khan)
-- **Repository:** [https://github.com/Ayaan-M-Khan/pokemon-bot](https://github.com/Ayaan-M-Khan/pokemon-bot)
-- **License:** MIT
+- **Repository:** [https://github.com/Ayaan-M-Khan/Bot-Scalper](https://github.com/Ayaan-M-Khan/Bot-Scalper)
