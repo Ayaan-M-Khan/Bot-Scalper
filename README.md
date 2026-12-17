@@ -1,25 +1,27 @@
-# ⚡ Scalper Engine
-
-The project version is in [package.json](package.json).
+# Scalper Engine
 
 > **Retail task dashboard and concurrency simulator**  
-> Created and maintained by **[Ayaan Khan](https://github.com/Ayaan-M-Khan/Bot-Scalper)**  
+> Created and maintained by **[Ayaan Khan](https://github.com/Ayaan-M-Khan/Bot-Scalper)**
+
+[Source release v0.1.0](https://github.com/Ayaan-M-Khan/Bot-Scalper/releases/tag/v0.1.0) · [Package metadata](package.json)
 
 ---
 
-## 🚀 2-Minute Turnkey Quickstart
+## Quick start
 
 Run Scalper locally in an **isolated, standalone desktop application format** without manual dependency debugging:
 
-### Option A: Local Desktop App (Recommended)
+### Local desktop app
 
 #### 1. Clone the repository
+
 ```bash
 git clone https://github.com/Ayaan-M-Khan/Bot-Scalper.git
 cd Bot-Scalper
 ```
 
-#### 2. Run Automated Environment Setup
+#### 2. Set up the environment
+
 The setup script automatically checks Python 3.10–3.12, creates an isolated `.venv`, installs modern pinned packages, installs Playwright Chromium drivers, and provisions frontend dependencies:
 
 * **macOS / Linux**:
@@ -32,7 +34,8 @@ The setup script automatically checks Python 3.10–3.12, creates an isolated `.
   setup.bat
   ```
 
-#### 3. Launch Turnkey Desktop App
+#### 3. Launch the desktop app
+
 ```bash
 python run_app.py
 ```
@@ -40,7 +43,7 @@ python run_app.py
 
 ---
 
-### Option B: Zero-Config Docker Compose
+### Docker Compose
 
 If you prefer containerized execution with pre-configured Playwright dependencies:
 
@@ -51,34 +54,24 @@ Open **http://localhost:3000** in your browser.
 
 ---
 
-## 🛠️ Project Structure
+## Project structure
 
-```
-├── bot/
-│   ├── main.py              # Asynchronous FastAPI daemon & telemetry streamer
-│   └── requirements.txt     # Pinned Python 3.10-3.12 dependencies
-├── src/
-│   ├── components/
-│   │   ├── MonitorsView.tsx # Live Retailer Health, Product Watcher & Terminal
-│   │   ├── TaskEngineSimulator.tsx # Concurrency simulator
-│   │   ├── ArchitectureLab.tsx     # Redis vs SQL locking lab
-│   │   ├── SupportedSites.tsx      # 70+ retail modules directory
-│   │   └── ...
-│   ├── data/                # Initial store monitors, products & profiles
-│   └── types.ts             # Strict TypeScript data contracts
-├── run_app.py               # Turnkey desktop app runner
-├── setup.sh                 # macOS/Linux automated setup
-├── setup.bat                # Windows automated setup
-├── docker-compose.yml       # Orchestrated multi-container stack
-├── Dockerfile.backend       # Playwright Python backend container
-└── Dockerfile.frontend      # Node.js Vite dashboard container
-```
+| Path | Purpose |
+| --- | --- |
+| [`bot/`](bot/) | FastAPI backend, telemetry, and Python requirements |
+| [`src/components/`](src/components/) | Dashboard, task simulator, and architecture lab |
+| [`src/data/`](src/data/) | Store monitors, products, and profiles |
+| [`src/types.ts`](src/types.ts) | TypeScript contracts |
+| [`run_app.py`](run_app.py) | Desktop launcher |
+| [`setup.sh`](setup.sh) and [`setup.bat`](setup.bat) | macOS/Linux and Windows setup |
+| [`docker-compose.yml`](docker-compose.yml) | Container configuration |
 
 ---
 
-## 📡 Live Visual Monitors & Telemetry
+## Monitors and telemetry
 
-Scalper features an integrated visual monitor dashboard:
+Scalper includes three monitor views.
+
 1. **Live Retailer Health & Ping Radar:** Real-time sub-second latency meters (<200ms Fast, 200–500ms Normal, >500ms Error) across Pokémon Center, Target, Best Buy, Walmart, Amazon, and Shopify.
 2. **Product Watcher Grid:** Track high-demand SKUs, target MSRPs, real-time in-stock badges, and instant restock simulation.
 3. **Live Streaming Telemetry Console:** Dark-mode terminal streaming cycle events, TLS handshakes, and restock alerts with log filtering.
